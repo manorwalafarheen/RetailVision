@@ -91,9 +91,10 @@ This project helped develop practical skills in Excel data analysis, dashboard c
 
 ## Project Files
 
-- 01_Dataset: Contains the original retail dataset.
-- 02_Analysis: Contains the Excel workbook used for data cleaning and analysis.
-- 03_Final_Dashboard: Contains the final Retail Vision dashboard workbook.
+- RetailVision_Dashboard_Only.xlsx – Final interactive Excel dashboard.
+- Sample - Superstore.csv – Original retail dataset.
+- RetailVision_Preview.png – Dashboard preview image.
+- README.md – Project documentation.
 
 ## Author
 
