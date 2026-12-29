@@ -98,3 +98,7 @@ This project helped develop practical skills in Excel data analysis, dashboard c
 ## Author
 
 Created as an Excel data analytics portfolio project.
+
+## Dashboard Preview
+
+![RetailVision Dashboard](RetailVision_Preview.png)
