@@ -1,8 +1,8 @@
-# Retail Vision – Retail Sales & Business Performance Analytics
+# RetailVision – Retail Sales & Business Performance Analytics
 
 ## Project Overview
 
-Retail Vision is an interactive retail sales and business performance dashboard developed using Microsoft Excel 2019.
+RetailVision is an interactive retail sales and business performance dashboard developed using Microsoft Excel 2019.
 
 The project analyzes retail data to understand sales, profit, customer segments, product categories, and regional performance. It uses Excel formulas, Pivot Tables, Pivot Charts, and slicers to turn raw data into meaningful business insights.
 
@@ -27,7 +27,6 @@ The dataset was used to analyze business performance across different regions, p
 ## Tools & Technologies
 
 - Microsoft Excel 2019
-- Microsoft Notepad
 - Kaggle Dataset
 - Excel Pivot Tables
 - Excel Pivot Charts
@@ -83,7 +82,7 @@ These insights help businesses make informed decisions and improve overall perfo
 
 ## Project Conclusion
 
-Retail Vision demonstrates how Microsoft Excel can be used to transform raw retail data into meaningful business insights.
+RetailVision demonstrates how Microsoft Excel can be used to transform raw retail data into meaningful business insights.
 
 Through data cleaning, analysis, Pivot Tables, Pivot Charts, and interactive slicers, this project provides a clear view of sales and profitability.
 
